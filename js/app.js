@@ -6,6 +6,8 @@ flsFunctions.isWebp();
 
 //? Импорт swiper----------------------
 // import * as mySwiper from "./swiper.js"
+import * as initSliders from "./swiper.js"
+
 
 
 //? Импорт header burger----------------------
@@ -14,7 +16,7 @@ import * as myheader from "./header.js"
 
 
 //? Импорт rating----------------------
-// import * as myRating from "./rating.js"
+import * as myRating from "./rating.js"
 
 //?dynamicAdapt------------------
 import { useDynamicAdapt } from './dynamicAdapt.js'
@@ -22,7 +24,7 @@ useDynamicAdapt()
 
 
 //?Popup----------------------
-import * as myPopup from "./popup.js"
+// import * as myPopup from "./popup.js"
 
 //? Диалоговое окно----------------------
 // import * as myNonModal from "./non-modal.js"
@@ -35,7 +37,7 @@ import * as myPopup from "./popup.js"
 // import * as lightDarkMode  from "./light-dark-mod.js"
 
 //? Accordion / Spollers----------------------
-// import * as AccordionSpollers  from "./accordion-spollers.js"
+import * as AccordionSpollers  from "./accordion-spollers.js"
 
 //? 3d Cards----------------------
 // import * as ThreeDcards  from "./3dcard.js"
@@ -54,7 +56,6 @@ import * as scrollToTop  from "./scroll-to-top.js"
 
 //? breadcrumbs----------------------
 // import * as breadCrumbs  from "./breadcrumbs.js"
-
 
 
 
